@@ -1,0 +1,5 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+hungry-panda-web.lovable.app	TRUE	/	FALSE	1999999999	__cf_bm	mXy52sad2GLrdFYr2Ew35VLxpCq0AIZWVsza8GkNhz0-1787857107.0330937-1.0.1.1-eELsG0QfE8m1yrpgHq_tQzPgu70XbBu1mLv.hz5YAuz.Dj9oSkR8niU_rJ0ebokpBwv5SnCWtUlW1Ek8vEtdR.3eRVc28.qdGxSzgd1_WjcTpPt4vZyTIQ2veETH4DEP
+lovable.app	TRUE	/	FALSE	1999999999	SameSite	None
+
